@@ -18,8 +18,4 @@
 3. git config user.name ivan.ivanov
 4. git config user.email ivanov@example.com
 
-Таблица, чтобы была
--| One | Two |
-| --- | --- |
-| 111 | 222 |
-| 111 | 333 |
+_gfgsfg_
