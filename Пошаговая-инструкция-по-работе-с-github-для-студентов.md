@@ -19,7 +19,7 @@
 4. git config user.email ivanov@example.com
 
 Таблица, чтобы была
-| One | Two |
+-| One | Two |
 | --- | --- |
 | 111 | 222 |
 | 111 | 333 |
