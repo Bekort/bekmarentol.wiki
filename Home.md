@@ -1,1 +1,15 @@
-index.html
+<!DOCTYPE html PUBLIC>
+<html>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <head>
+  <body bgcolor ="#ffcc00">
+   <title> DESIGN OF INFORM. SYS.</title>
+ </head>
+ <body>
+  <center><h3> Добро пожаловать </h3></center>
+   <center></h4> Ахмадалиев У.А. ИДБ 14-14 </h4></center>
+   <p align = "center"><a href="https://github.com/Bekort">Мой профиль</a></p>
+   <p align = "center"><a href = "https://github.com/Bekort/bekmarentol">Мой депозиторий </a></p>
+   <p align = "center"><a href = "https://github.com/Bekort/bekmarentol/wiki"> Wiki-страница </a></p>
+  </body>
+</html>
