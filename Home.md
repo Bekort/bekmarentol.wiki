@@ -3,7 +3,6 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
  <head>
   <body bgcolor ="#ffcc00">
-   <title> DESIGN OF INFORM. SYS.</title>
  </head>
  <body>
   <center><h3> Добро пожаловать </h3></center>
