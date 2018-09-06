@@ -17,3 +17,11 @@
 2. Переходим в свежесозданную папку репозитория и настраиваем его:
 3. git config user.name ivan.ivanov
 4. git config user.email ivanov@example.com
+И тут таблица, чтобы была.
+{ |
+! table 1
+! table 2
+! table 3
+| -
+| one || two || three
+|}
