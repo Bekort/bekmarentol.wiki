@@ -5,7 +5,7 @@
   <body bgcolor ="#ffcc00">
  </head>
  <body>
-  <center> <h3> Добро пожаловать </h3> </center>
+  <center> Добро пожаловать  </center>
    <center> </h4> Ахмадалиев У.А. ИДМ 18-03 </h4> </center>
    <p align = "center"><a href="https://github.com/Bekort">Мой профиль</a></p>
    <p align = "center"><a href = "https://github.com/Bekort/bekmarentol">Мой депозиторий </a></p>
