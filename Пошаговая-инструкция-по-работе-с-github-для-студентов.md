@@ -18,6 +18,7 @@
 3. git config user.name ivan.ivanov
 4. git config user.email ivanov@example.com
 И тут таблица, чтобы была.
+
 { |
 ! table 1
 ! table 2
